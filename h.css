@@ -1,0 +1,187 @@
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: var(--bg-dark);
+    color: #ff0000;
+    margin: 0;
+    padding: 0;
+    direction: rtl; /* للغة العربية */
+}
+
+/* الألوان الأساسية: الأزرق الداكن (للاحترافية) والأصفر/البرتقالي (للطاقة والأمان) */
+:root {
+    --primary-color: #004d99; /* أزرق داكن */
+    --accent-color: #ffc107;  /* أصفر / كهرماني */
+    --text-color: #333;
+    --bg-light: --bg-light;
+    --bg-dark: #2c3e50;
+}
+
+/* الخطوط والعناوين */
+h1, h2, h3 { color: var(--primary-color); }
+
+/* قسم الواجهة الرئيسية (Hero Section) */
+.hero-section {
+    background-color: var(--bg-dark);
+    color: var(--bg-dark);
+    padding: 100px 20px;
+    text-align: center;
+}
+
+.hero-section h1 {
+    color: var(--bg-dark);
+    font-size: 2.5em;
+    margin-bottom: 10px;
+}
+
+.hero-section p {
+    font-size: 1.2em;
+    margin-bottom: 30px;
+}
+
+.cta-buttons a {
+    display: inline-block;
+    padding: 12px 25px;
+    margin: 10px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.cta-primary {
+    background-color: var(--accent-color);
+    color: var(--text-color);
+}
+
+.cta-secondary {
+    background-color: transparent;
+    color: var(--bg-dark);
+    border: 2px solid var(--bg-dark);
+}
+
+/* الأقسام العامة */
+.section {
+    padding: 50px 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+    text-align: right;
+}
+
+.section h2 {
+    text-align: center;
+    margin-bottom: 40px;
+    border-bottom: 3px solid var(--accent-color);
+    display: inline-block;
+    padding-bottom: 5px;
+}
+
+/* قسم الميزات (Features) */
+.features-grid {
+    display: flex;
+    justify-content: space-around;
+    gap: 20px;
+    flex-wrap: wrap;
+    text-align: center;
+}
+
+.feature-item {
+    background-color: var(--bg-light);
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    width: 30%; /* لتظهر 3 في الصف الواحد */
+    min-width: 250px;
+}
+.feature-item h3 { color: #008000; } /* استخدام لون أخضر للدلالة على الأمان */
+
+/* قسم من نحن (About Us) */
+.about-us {
+    background-color: var(--bg-dark);
+}
+
+.about-content {
+    display: flex;
+    gap: 40px;
+    align-items: center;
+}
+
+.profile-image-container {
+    position: relative;
+    flex-shrink: 0;
+}
+
+.profile-img {
+    width: 250px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 50%; /* لجعل الصورة دائرية */
+    border: 5px solid var(--accent-color);
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.2);
+}
+
+.experience-badge {
+    position: absolute;
+    bottom: 10px;
+    left: 10px;
+    background-color: var(--primary-color);
+    color: var(--bg-dark);
+    padding: 5px 10px;
+    border-radius: 3px;
+    font-weight: bold;
+    font-size: 0.9em;
+}
+
+.about-text {
+    flex-grow: 1;
+    text-align: justify;
+    line-height: 1.8;
+}
+
+/* زر الاتصال العائم (مهم جداً) */
+.floating-call-btn {
+    position: fixed;
+    bottom: 20px;
+    left: 20px;
+    background-color: #ff0019; /* أحمر للطوارئ */
+    color: var(--bg-dark);
+    padding: 15px 25px;
+    border-radius: 50px;
+    text-decoration: none;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+    z-index: 1000;
+    font-weight: bold;
+    animation: pulse 2s infinite;
+}
+
+/* تأثير النبض لزر الاتصال */
+@keyframes pulse {
+    0% { box-shadow: 0 0 0 0 rgba(255, 0, 25, 0.4); }
+    70% { box-shadow: 0 0 0 10px rgba(255, 0, 25, 0); }
+    100% { box-shadow: 0 0 0 0 rgba(220, 53, 69, 0); }
+}
+
+/* الفوتر (الختام) */
+footer {
+    background-color: var(--bg-dark);
+    color: #ccc;
+    text-align: center;
+    padding: 20px;
+    font-size: 0.9em;
+}
+
+/* التجاوب (Responsive Design) - لجعل الموقع جيداً على الموبايل */
+@media (max-width: 768px) {
+    .about-content {
+        flex-direction: column;
+        text-align: center;
+    }
+    .profile-image-container {
+        margin-bottom: 20px;
+    }
+    .about-text {
+        text-align: center;
+    }
+    .feature-item {
+        width: 100%;
+    }
+}
